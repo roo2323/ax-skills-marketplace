@@ -6,7 +6,7 @@
     {
       "name": "biz-ax",
       "source": "./plugins/biz-ax",
-      "description": "온라인그룹 매출 AX — 전수조사(survey)·자연어 질의+신호등(status-query)·메일→노션 수집(collect) 3종 스킬. 15종 양식 인벤토리(F1~F15) 기반 분기·획득경로·RAW 파싱 + 앱 예약됨 매시간 무인 정기 수집 모드 (v0.3.0)"
+      "description": "온라인그룹 매출 AX — 전수조사(survey)·자연어 질의+신호등(status-query)·메일→노션 수집(collect) 3종 스킬. 17종 양식 인벤토리(F1~F17) 기반 분기·획득경로·RAW 파싱 + 앱 예약됨 무인 정기 수집 모드(Tier A/B·❓미분류 버킷) (v0.3.1)"
     }
   ]
 }

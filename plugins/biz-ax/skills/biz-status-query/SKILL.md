@@ -9,7 +9,7 @@ description: 온라인그룹 사업현황(매출·영업이익·M/S·목표·신
 핵심 원칙: 임의 쿼리를 만들지 않는다 — 질문에서 **구조화 조건(월·지표·대상)** 을 추출→표시→해당 월 페이지의 표를 읽어 필터→답변.
 
 > 전제: (1) 이 Claude 계정에 **Notion 커넥터**가 연결돼 있고, (2) 아래 "매출지표" 허브 페이지가 이 계정에 **읽기 공유**돼 있어야 한다.
-> 섹션·양식 구조 참조: [`references/form-inventory.md`](../../references/form-inventory.md) (F1~F15, 슬라이드 제목·단위·출처).
+> 섹션·양식 구조 참조: [`references/form-inventory.md`](../../references/form-inventory.md) (F1~F17, 슬라이드 제목·단위·출처).
 
 ## 데이터 구조 (월별 관리)
 - **허브(부모) 페이지**: "매출지표 (개인전용·AX데모)" — https://app.notion.com/p/4372340652348158aa8bea6c06221957
