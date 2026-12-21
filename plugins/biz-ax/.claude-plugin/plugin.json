@@ -1,7 +1,7 @@
 {
   "name": "biz-ax",
-  "version": "0.1.1",
-  "description": "온라인그룹 매출 AX 스킬 번들 (survey / status-query / collect). Claude앱 Notion·MS365 커넥터 전제.",
+  "version": "0.2.0",
+  "description": "온라인그룹 매출 AX 스킬 번들 (survey / status-query / collect). 15종 양식 인벤토리(F1~F15) 기반 분기·획득경로(커넥터/브라우저다운로드/PC변환)·RAW 파싱 포함. Claude앱 Notion·MS365 커넥터 전제.",
   "author": {
     "name": "김도훈 (D2C플랫폼팀)"
   },
@@ -10,6 +10,17 @@
     "사업현황",
     "신호등",
     "노션",
-    "AX"
+    "AX",
+    "양식 인벤토리",
+    "가마감",
+    "원단위",
+    "일일판매동향",
+    "OBS",
+    "마일스톤",
+    "RAW",
+    "xlsb",
+    "획득경로",
+    "교차검증",
+    "MS365"
   ]
 }
