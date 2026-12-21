@@ -1,7 +1,15 @@
 {
   "name": "biz-ax",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "온라인그룹 매출 AX 스킬 번들 (survey / status-query / collect). Claude앱 Notion·MS365 커넥터 전제.",
-  "author": { "name": "김도훈 (D2C플랫폼팀)" },
-  "keywords": ["매출", "사업현황", "신호등", "노션", "AX"]
+  "author": {
+    "name": "김도훈 (D2C플랫폼팀)"
+  },
+  "keywords": [
+    "매출",
+    "사업현황",
+    "신호등",
+    "노션",
+    "AX"
+  ]
 }
