@@ -7,6 +7,11 @@
       "name": "biz-ax",
       "source": "./plugins/biz-ax",
       "description": "온라인그룹 매출 AX — 전수조사(survey)·자연어 질의+신호등(status-query)·메일→노션 수집(collect) 3종 스킬. 17종 양식 인벤토리(F1~F17) 기반 분기·획득경로·RAW 파싱 + 앱 예약됨 무인 정기 수집(Tier A/B·❓미분류) + 집계·질의 인덱스 DB 선독·dual-build (v0.4.0)"
+    },
+    {
+      "name": "sales-ax",
+      "source": "./plugins/sales-ax",
+      "description": "D2C영업담당 영업팀 AX — 회의록 적재(meeting-log, 회의체별 지시·Comment 액션 트래커)·주간보고 적재(weekly-report, 핵심과제 트리)·과제 질의(status-query) 3종 스킬. 회의록·주간보고·구독 자유표 3포맷을 단일 \"영업 과제 트래커\" DB로 흡수(출처유형별 행)하고 신재호 회의록 DB에 relation 정합(중복 생성 금지). 트래커 1순위 필터 질의(지연·미완 F/up·임원코멘트·주차별 핵심과제)·원문 폴백. 타깃 DB 미생성 → 좌표 placeholder (v0.1.0)"
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "name": "sales-ax",
+  "version": "0.1.0",
+  "description": "D2C영업담당 영업팀 AX 스킬 번들 (meeting-log / weekly-report / status-query). 회의록(회의체별 지시·Comment 액션 트래커)·주간보고(핵심과제 트리)를 단일 \"영업 과제 트래커\" DB로 흡수(출처유형별 행)하고, 신재호 책임 회의록 DB에 relation으로 정합(중복 생성 금지). 트래커를 1순위 필터 소스로 자연어 질의(지연·미완 F/up·임원코멘트·주차별 핵심과제). Claude앱 Notion 커넥터 전제. 타깃 DB 미생성 → 좌표 placeholder.",
+  "author": {
+    "name": "김도훈 (D2C플랫폼팀)"
+  },
+  "keywords": [
+    "영업팀",
+    "D2C영업담당",
+    "회의록",
+    "주간보고",
+    "과제질의",
+    "액션트래커",
+    "지시사항",
+    "핵심과제",
+    "신호등",
+    "F/up",
+    "노션",
+    "AX",
+    "과제 트래커"
+  ]
+}
