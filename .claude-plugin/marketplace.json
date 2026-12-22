@@ -11,7 +11,7 @@
     {
       "name": "sales-ax",
       "source": "./plugins/sales-ax",
-      "description": "D2C영업담당 영업팀 AX — 회의록 적재(meeting-log, 회의체별 지시·Comment 액션 트래커)·주간보고 적재(weekly-report, 핵심과제 트리)·과제 질의(status-query) 3종 스킬. 회의록·주간보고·구독 자유표 3포맷을 단일 \"영업 과제 트래커\" DB로 흡수(출처유형별 행)하고 신재호 회의록 DB에 relation 정합(중복 생성 금지). 트래커 1순위 필터 질의(지연·미완 F/up·임원코멘트·주차별 핵심과제)·원문 폴백. 타깃 DB 미생성 → 좌표 placeholder (v0.1.0)"
+      "description": "D2C영업담당 영업팀 AX — 회의록 적재(meeting-log)·주간보고 적재(weekly-report)·회의록 질의(status-query) 3종 스킬. 신재호 책임의 \"회의록\" 노션 DB 정합: 회의 1건=페이지 1개 적재(지시·결정·미결은 본문 고정 섹션 서술, 행 분해 금지), 분류 사전은 DB select 런타임 조회(하드코딩 금지). DB 속성 필터 + 본문 결정/미결·AI요약 추출 질의 + Notion AI 네이티브 안내. 주간보고는 회의유형=주간+소분류=주간보고로 최소 흡수(별도 DB 후속). 영업담당 전체 일반화(팀은 DB 값) (v0.2.0)"
     }
   ]
 }
