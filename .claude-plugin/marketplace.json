@@ -7,11 +7,6 @@
       "name": "biz-ax",
       "source": "./plugins/biz-ax",
       "description": "온라인그룹 매출 AX — 전수조사(survey)·자연어 질의+신호등(status-query)·메일→노션 수집(collect) 3종 스킬. 17종 양식 인벤토리(F1~F17) 기반 분기·획득경로·RAW 파싱 + 앱 예약됨 무인 정기 수집(Tier A/B·❓미분류) + 집계·질의 인덱스 DB 선독·dual-build (v0.4.0)"
-    },
-    {
-      "name": "sales-ax",
-      "source": "./plugins/sales-ax",
-      "description": "D2C영업담당 영업팀 AX — 회의록 적재(meeting-log)·주간보고 적재(weekly-report)·회의록 질의(status-query) 3종 스킬. 신재호 책임의 \"회의록\" 노션 DB 정합: 회의 1건=페이지 1개 적재(지시·결정·미결은 본문 고정 섹션 서술, 행 분해 금지), 분류 사전은 DB select 런타임 조회(하드코딩 금지). DB 속성 필터 + 본문 결정/미결·AI요약 추출 질의 + Notion AI 네이티브 안내. 주간보고는 회의유형=주간+소분류=주간보고로 최소 흡수(별도 DB 후속). 영업담당 전체 일반화(팀은 DB 값) (v0.2.0)"
     }
   ]
 }
