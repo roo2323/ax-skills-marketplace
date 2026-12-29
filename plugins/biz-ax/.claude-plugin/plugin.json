@@ -1,7 +1,7 @@
 {
   "name": "biz-ax",
-  "version": "0.4.0",
-  "description": "온라인그룹 매출 AX 스킬 번들 (survey / status-query / collect). 17종 양식 인벤토리(F1~F17) 기반 분기·획득경로·RAW 파싱 + 앱 예약됨 무인 정기 수집(Tier A/B·❓미분류) + 집계·질의 인덱스 DB 선독(status-query 1순위 필터·월페이지 폴백)과 collect dual-build(월페이지+인덱스 팩트 upsert). Claude앱 Notion·MS365 커넥터 전제.",
+  "version": "0.5.0",
+  "description": "온라인그룹 매출 AX 스킬 번들 (survey / status-query / collect / daily-report). 17종 양식 인벤토리(F1~F17) 기반 분기·획득경로·RAW 파싱 + 앱 예약됨 무인 정기 수집(Tier A/B·❓미분류) + 집계·질의 인덱스 DB 선독(status-query 1순위 필터·월페이지 폴백)과 collect dual-build(월페이지+인덱스 팩트 upsert) + 최신월 신호등·리스크·전망·구독 데일리 리포트(읽기 전용·예약 브리핑). Claude앱 Notion·MS365 커넥터 전제.",
   "author": {
     "name": "김도훈 (D2C플랫폼팀)"
   },
@@ -30,6 +30,8 @@
     "미분류",
     "인덱스DB",
     "집계",
-    "dual-build"
+    "dual-build",
+    "데일리리포트",
+    "브리핑"
   ]
 }
