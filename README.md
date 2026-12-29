@@ -20,9 +20,10 @@ Plugins → Add → Add marketplace → 이 레포 URL 입력 → `biz-ax` 설�
 - **biz-mail-survey** — 매출 메일 양식 전수조사(디스커버리)
 - **biz-status-query** — 사업현황 자연어 질의 + 신호등
 - **biz-mail-collect** — Outlook 메일 → 노션 허브 수집·적재
-- **biz-daily-report** — 최신월 신호등·리스크·전망·구독 데일리 리포트(읽기 전용·예약 브리핑)
+- **biz-daily-report** — 최신월 종합 데일리 리포트(판매·매출·신호등·리스크·전망·구독·OBS·VOC, 양식근거 블록·읽기 전용·예약 브리핑)
 
 ## 버전
+- 0.6.0 — biz-daily-report 종합 브리핑 확장(판매·매출현황/리스크·이슈/OBS/VOC 블록 추가, 블록별 양식(F번호) 근거).
 - 0.5.0 — biz-daily-report 추가(최신월 읽기 전용 브리핑: 신호등·리스크·연간전망·구독).
 - 0.4.0 — 집계·질의 인덱스 DB 선독(status-query 1순위)·collect dual-build.
 - 0.1.0 — 초기(월페이지 기반). 다음: 원문 보존 + 인덱스 DB 구조 반영 예정.
