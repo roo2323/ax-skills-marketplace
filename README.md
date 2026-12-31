@@ -21,8 +21,10 @@ Plugins → Add → Add marketplace → 이 레포 URL 입력 → `biz-ax` 설�
 - **biz-status-query** — 사업현황 자연어 질의 + 신호등
 - **biz-mail-collect** — Outlook 메일 → 노션 허브 수집·적재
 - **biz-daily-report** — 최신월 종합 데일리 리포트(판매·매출·신호등·리스크·전망·구독·OBS·VOC, 양식근거 블록·읽기 전용·예약 브리핑)
+- **biz-sales-review** - 그룹장용 영업팀 회의록·주간보고 읽기 전용·단방향 조회(영업담당 회의록 DB를 읽기만, 쓰지 않음)
 
 ## 버전
+- 0.7.0 - biz-sales-review 신규 스킬(그룹장이 영업팀 회의록·주간보고를 읽기 전용·단방향으로 조회). 영업담당 회의록 DB(sales-ax 정본) 읽기 계약 사본 + 데모 시드 더미. 분리 원칙(영업담당은 biz-ax 매출 상세 불가, 역방향만) 스킬 가드레일로 명시.
 - 0.6.0 — biz-daily-report 종합 브리핑 확장(판매·매출현황/리스크·이슈/OBS/VOC 블록 추가, 블록별 양식(F번호) 근거).
 - 0.5.0 — biz-daily-report 추가(최신월 읽기 전용 브리핑: 신호등·리스크·연간전망·구독).
 - 0.4.0 — 집계·질의 인덱스 DB 선독(status-query 1순위)·collect dual-build.

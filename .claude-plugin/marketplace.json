@@ -6,7 +6,7 @@
     {
       "name": "biz-ax",
       "source": "./plugins/biz-ax",
-      "description": "온라인그룹 매출 AX — 전수조사(survey)·자연어 질의+신호등(status-query)·메일→노션 수집(collect)·데일리 리포트(daily-report) 4종 스킬. 17종 양식 인벤토리(F1~F17) 기반 분기·획득경로·RAW 파싱 + 앱 예약됨 무인 정기 수집(Tier A/B·❓미분류) + 집계·질의 인덱스 DB 선독·dual-build + 최신월 종합 데일리 브리핑(판매·매출·신호등·리스크·전망·구독·OBS·VOC, 양식근거 블록) (v0.6.0)"
+      "description": "온라인그룹 매출 AX - 전수조사(survey)·자연어 질의+신호등(status-query)·메일→노션 수집(collect)·데일리 리포트(daily-report)·영업팀 회의록 조회(sales-review) 5종 스킬. 17종 양식 인벤토리(F1~F17) 기반 분기·획득경로·RAW 파싱 + 앱 예약됨 무인 정기 수집(Tier A/B·❓미분류) + 집계·질의 인덱스 DB 선독·dual-build + 최신월 종합 데일리 브리핑(판매·매출·신호등·리스크·전망·구독·OBS·VOC, 양식근거 블록) + 그룹장용 영업팀 회의록·주간보고 읽기 전용·단방향 조회 (v0.7.0)"
     }
   ]
 }
